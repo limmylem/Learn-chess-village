@@ -1,0 +1,10 @@
+name = "pawn-to-king"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-01"
+
+# Not secret: from your Lemon Squeezy dashboard (Settings → Stores, and the product page)
+[vars]
+LS_STORE_ID = "YOUR_STORE_ID"
+LS_PRODUCT_ID = "YOUR_PRODUCT_ID"
+# Set to "1" only while testing with Lemon Squeezy test-mode keys, then remove it
+# ALLOW_TEST_KEYS = "1"

@@ -1,0 +1,16 @@
+{
+  "name": "pawn-to-king-web",
+  "version": "1.0.0",
+  "description": "Pawn to King website: the chess game and its licence check",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy",
+    "test": "node test/unit.mjs && node test/content.mjs"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  }
+}

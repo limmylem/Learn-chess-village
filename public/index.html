@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pawn to King – learn chess from zero to 2000</title>
+<meta name="description" content="A pixel-art chess school that takes you from how the pieces move to 2000 rapid: 65 interactive lessons, 40,000 rated puzzles, bots from 250 to 2250, game review and openings and endgame trainers. No daily limits. Try two villages free, then $10 once.">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/fonts/pixelify.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>Pawn to King</h1>
+  <p class="lead">Travel through ten chess villages, from how the pieces move to 2000 rapid and a 2300 puzzle rating.</p>
+  <div class="acts"><a class="btn" href="/play/">Play the first two villages free</a><span class="muted">No sign-up. Works in your browser, on computer and phone.</span></div>
+  <img class="shot" src="/shot.png" width="1200" height="720" alt="The pixel-art village of Pawnbrook: a school, a puzzle tower, an arena and a library along a road, with a gold arrow pointing to the next goal.">
+  <p class="muted" style="margin:0">Each village is a chess club. Beat its champion and pass the hall's exam to open the road.</p>
+
+  <h2>How it works</h2>
+  <div class="grid">
+    <div class="card"><b>Start from zero</b><br>65 hands-on lessons, from moving a rook to rook endgames, prophylaxis and calculation. You learn by playing moves on the board, not by reading.</div>
+    <div class="card"><b>40,000 real puzzles</b><br>Rated puzzles from real games adapt to your level, with themes to train, sprints and exams. Every one you miss comes back later until you've got it.</div>
+    <div class="card"><b>Bots for every level</b><br>Play rapid games against bots from 250 to 2250. Your rapid rating moves with every rated game.</div>
+    <div class="card"><b>Learn from your games</b><br>After each game the review finds your mistakes, explains them, and lets you try the better move yourself.</div>
+    <div class="card"><b>Openings and endgames</b><br>A repertoire trainer that tests your lines again just before you'd forget them, and endgame drills against the engine.</div>
+    <div class="card"><b>No daily limits</b><br>Learn for ten minutes or all day, every day. A gold arrow always shows you the next best thing to do.</div>
+  </div>
+
+  <h2>Price</h2>
+  <div class="price">
+    <div class="big">$10</div>
+    <p style="margin:6px 0 14px">One payment. No subscription. All ten villages, every lesson, puzzle and bot.</p>
+    <div class="acts"><a class="btn" id="buy" href="#">Buy the full game</a><a class="btn alt" href="/play/">Try it first</a></div>
+    <p style="margin:14px 0 0;font-size:15px">After paying you get a licence key by email. Enter it in the game when you leave the second village. Your progress is kept.</p>
+  </div>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>Your progress is saved in your browser. To move to another device, use <i>Passport → Save backup</i> to save a file, then <i>Load backup</i> on the other device.</li>
+    <li>Already play a bit? A placement test skips you ahead to the right village.</li>
+    <li>Ratings in the game are your own Pawn to King ratings. The goals match about 2000 rapid and 2300 puzzles on Lichess.</li>
+  </ul>
+
+  <footer>
+    <a href="/terms.html">Terms &amp; refunds</a> · <a href="/privacy.html">Privacy</a> · <a href="/credits.html">Credits</a> · <a href="/imprint.html">Contact</a>
+  </footer>
+</div>
+<script src="/play/config.js"></script>
+<script>document.getElementById('buy').href = (window.WW_CONFIG || {}).checkout || '#';</script>
+</body>
+</html>
