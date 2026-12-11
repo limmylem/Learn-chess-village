@@ -2,7 +2,7 @@
 
 A pixel-art chess school that takes a complete beginner to **2000 rapid** and a **2300 puzzle rating** (the Lichess puzzle scale). Ten villages, each a chess club, with:
 
-- **School:** 65 hands-on lessons, from how the pieces move to calculation, prophylaxis and rook endgames. Every lesson is played on the board.
+- **School:** 86 hands-on lessons, from how the pieces move to calculation, prophylaxis and rook endgames. Every lesson is played on the board.
 - **Puzzle Tower:** 40,506 rated puzzles from the Lichess database (CC0), each checked move by move. Rated mode, themes, sprints and exams. Puzzles you miss come back in a spaced-repetition mistakes deck.
 - **Arena:** rapid games against bots from 250 to 2250, with a rapid rating, clocks, and a champion to beat in each village.
 - **Game review:** finds inaccuracies, mistakes and blunders, explains them, adds them to your deck, and lets you try the better move.
